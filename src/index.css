@@ -52,6 +52,20 @@
   --text-display--font-weight: 400;
 }
 
+/* ============================================================
+   Color design tokens
+   ============================================================ */
+@theme {
+  --color-base: #FAF9F6;         /* メイン背景 */
+  --color-base-sub: #F1ECE4;     /* サブ背景 */
+  --color-surface: #FFFFFF;      /* カード背景 */
+  --color-ink: #292522;          /* メイン文字 */
+  --color-ink-muted: #827B73;    /* サブ文字 */
+  --color-accent-black: #171614; /* アクセントブラック */
+  --color-line: #E7E1D8;         /* 境界線 */
+  --color-accent: #B49A75;       /* 補助アクセント */
+}
+
 :root {
   font-family: var(--font-sans);
   font-synthesis: none;
@@ -59,8 +73,8 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  color: #292522;
-  background: #faf9f6;
+  color: var(--color-ink);
+  background: var(--color-base);
 }
 
 * {
