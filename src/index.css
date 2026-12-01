@@ -56,14 +56,14 @@
    Color design tokens
    ============================================================ */
 @theme {
-  --color-base: #FAF9F6;         /* メイン背景 */
-  --color-base-sub: #F1ECE4;     /* サブ背景 */
-  --color-surface: #FFFFFF;      /* カード背景 */
-  --color-ink: #292522;          /* メイン文字 */
-  --color-ink-muted: #827B73;    /* サブ文字 */
-  --color-accent-black: #171614; /* アクセントブラック */
-  --color-line: #E7E1D8;         /* 境界線 */
-  --color-accent: #B49A75;       /* 補助アクセント */
+  --color-background: #FAF9F6;      /* メイン背景 */
+  --color-background-sub: #F1ECE4;  /* サブ背景 */
+  --color-surface: #FFFFFF;         /* カード背景 */
+  --color-ink: #292522;             /* メイン文字 */
+  --color-ink-muted: #6C6660;       /* サブ文字 */
+  --color-accent-black: #171614;    /* アクセントブラック */
+  --color-line: #E7E1D8;            /* 境界線 */
+  --color-accent: #B49A75;          /* 補助アクセント */
 }
 
 :root {
@@ -74,7 +74,7 @@
   -moz-osx-font-smoothing: grayscale;
 
   color: var(--color-ink);
-  background: var(--color-base);
+  background: var(--color-background);
 }
 
 * {

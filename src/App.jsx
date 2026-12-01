@@ -1,11 +1,11 @@
 // カラースウォッチ用の一覧
 // className は Tailwind がクラスを検出できるよう、完成したクラス名で書く
 const colors = [
-  { name: 'base', hex: '#FAF9F6', label: 'メイン背景', className: 'bg-base' },
-  { name: 'base-sub', hex: '#F1ECE4', label: 'サブ背景', className: 'bg-base-sub' },
+  { name: 'background', hex: '#FAF9F6', label: 'メイン背景', className: 'bg-background' },
+  { name: 'background-sub', hex: '#F1ECE4', label: 'サブ背景', className: 'bg-background-sub' },
   { name: 'surface', hex: '#FFFFFF', label: 'カード背景', className: 'bg-surface' },
   { name: 'ink', hex: '#292522', label: 'メイン文字', className: 'bg-ink' },
-  { name: 'ink-muted', hex: '#827B73', label: 'サブ文字', className: 'bg-ink-muted' },
+  { name: 'ink-muted', hex: '#6C6660', label: 'サブ文字', className: 'bg-ink-muted' },
   { name: 'accent-black', hex: '#171614', label: 'アクセントブラック', className: 'bg-accent-black' },
   { name: 'line', hex: '#E7E1D8', label: '境界線', className: 'bg-line' },
   { name: 'accent', hex: '#B49A75', label: '補助アクセント', className: 'bg-accent' },
@@ -13,7 +13,7 @@ const colors = [
 
 function App() {
   return (
-    <div className="min-h-screen bg-base flex items-center justify-center p-6">
+    <div className="min-h-screen bg-background flex items-center justify-center p-6">
       <div className="bg-surface border border-line p-10 rounded-2xl shadow-lg text-center">
         <p className="font-display text-display text-ink">
           Coffee &amp; Code
@@ -39,7 +39,7 @@ function App() {
         </div>
 
         {/* Color swatches */}
-        <div className="mt-10 p-6 bg-base-sub rounded-xl text-left">
+        <div className="mt-10 p-6 bg-background-sub rounded-xl text-left">
           <h2 className="text-subheading">Color Palette</h2>
           <ul className="mt-4 grid grid-cols-2 gap-4 md:grid-cols-4">
             {colors.map((color) => (
